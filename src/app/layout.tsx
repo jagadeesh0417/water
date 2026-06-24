@@ -67,7 +67,7 @@ export default function RootLayout({
             <ToastProvider>
               <Header />
               <CartDrawer />
-              <main className="pt-16 sm:pt-20">{children}</main>
+              <main>{children}</main>
               <Footer />
             </ToastProvider>
           </CartProvider>

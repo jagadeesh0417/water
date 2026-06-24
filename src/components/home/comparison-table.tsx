@@ -17,7 +17,7 @@ export function ComparisonTable() {
     <AnimatedSection className="py-24 bg-zinc-950">
       <div className="max-w-4xl mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-[Cinzel] text-white">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-serif text-white">
             Quantum Cure vs <span className="text-zinc-500">Ordinary Water</span>
           </h2>
           <p className="mt-4 text-zinc-400">See the difference premium wellness makes.</p>

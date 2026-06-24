@@ -39,7 +39,7 @@ export function ScienceSection() {
         <AnimatedSection>
           <div className="text-center mb-16">
             <span className="text-[#D4AF37] text-sm tracking-widest uppercase">The Science Behind</span>
-            <h2 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-bold font-[Cinzel] text-white">
+            <h2 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-bold font-serif text-white">
               Quantum <span className="text-[#D4AF37]">Wellness</span>
             </h2>
           </div>
@@ -57,7 +57,7 @@ export function ScienceSection() {
               >
                 <Card hover>
                   <div className="flex items-start gap-3">
-                    <span className="text-[#D4AF37] font-bold text-lg font-[Cinzel] mt-0.5">
+                    <span className="text-[#D4AF37] font-bold text-lg font-serif mt-0.5">
                       {String(i + 1).padStart(2, "0")}
                     </span>
                     <div>
@@ -75,7 +75,7 @@ export function ScienceSection() {
               <div className="aspect-square rounded-xl bg-gradient-to-br from-[#D4AF37]/5 via-black to-[#D4AF37]/5 flex items-center justify-center border border-[#D4AF37]/10">
                 <div className="text-center p-8">
                   <span className="text-6xl block mb-4">🔬</span>
-                  <h3 className="text-xl font-[Cinzel] text-white mb-3">Advanced Formulation</h3>
+                  <h3 className="text-xl font-serif text-white mb-3">Advanced Formulation</h3>
                   <p className="text-sm text-zinc-400 leading-relaxed">
                     Every bottle of Quantum Cure represents the intersection of nature&apos;s wisdom and modern wellness science.
                   </p>

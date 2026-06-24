@@ -42,7 +42,7 @@ export function WhoUses() {
     <AnimatedSection className="py-24 bg-black">
       <div className="max-w-7xl mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-[Cinzel] text-white">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-serif text-white">
             Who Uses <span className="text-[#D4AF37]">Quantum Cure</span>?
           </h2>
           <p className="mt-4 text-zinc-400 max-w-2xl mx-auto">

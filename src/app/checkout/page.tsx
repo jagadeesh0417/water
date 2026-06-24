@@ -39,7 +39,7 @@ export default function CheckoutPage() {
   return (
     <div className="min-h-screen bg-black pt-24">
       <div className="max-w-2xl mx-auto px-4 py-8">
-        <h1 className="text-3xl font-bold font-[Cinzel] text-white mb-8">Checkout</h1>
+        <h1 className="text-3xl font-bold font-serif text-white mb-8">Checkout</h1>
         <Card className="p-6 space-y-4">
           {items.map(item => (
             <div key={item.id} className="flex justify-between text-sm">

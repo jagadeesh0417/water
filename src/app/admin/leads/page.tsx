@@ -14,7 +14,7 @@ export default function AdminLeads() {
   return (
     <div className="min-h-screen bg-black">
       <div className="max-w-7xl mx-auto px-4 py-8">
-        <h1 className="text-2xl font-bold font-[Cinzel] text-white mb-8">Leads</h1>
+        <h1 className="text-2xl font-bold font-serif text-white mb-8">Leads</h1>
 
         <div className="flex gap-4 mb-6">
           {tabs.map(tab => (

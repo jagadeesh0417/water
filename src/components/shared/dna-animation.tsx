@@ -11,11 +11,16 @@ export function DNAAnimation() {
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
 
-    canvas.width = window.innerWidth;
-    canvas.height = 400;
+    function resize() {
+      if (!canvas) return;
+      canvas.width = canvas.offsetWidth;
+      canvas.height = canvas.offsetHeight;
+    }
+
+    resize();
 
     let time = 0;
-    const pairs = 16;
+    const pairs = 20;
     const amplitude = 60;
     const frequency = 0.02;
     const verticalSpacing = 22;
@@ -26,42 +31,44 @@ export function DNAAnimation() {
       time += 0.02;
 
       const centerX = canvas.width / 2;
-      const startY = (canvas.height - pairs * verticalSpacing) / 2;
+      const visiblePairs = Math.min(pairs, Math.floor(canvas.height / verticalSpacing));
+      const totalHeight = visiblePairs * verticalSpacing;
+      const startY = (canvas.height - totalHeight) / 2;
 
-      for (let i = 0; i < pairs; i++) {
+      for (let i = 0; i < visiblePairs; i++) {
         const y = startY + i * verticalSpacing;
         const offset = Math.sin(i * frequency + time) * amplitude;
         const x1 = centerX - 40 + offset;
         const x2 = centerX + 40 - offset;
 
         const gradient = ctx.createLinearGradient(x1, y, x2, y);
-        gradient.addColorStop(0, "rgba(212, 175, 55, 0.6)");
-        gradient.addColorStop(0.5, "rgba(255, 255, 255, 0.9)");
-        gradient.addColorStop(1, "rgba(212, 175, 55, 0.6)");
+        gradient.addColorStop(0, "rgba(212, 175, 55, 0.4)");
+        gradient.addColorStop(0.5, "rgba(255, 255, 255, 0.7)");
+        gradient.addColorStop(1, "rgba(212, 175, 55, 0.4)");
 
         ctx.beginPath();
-        ctx.arc(x1, y, 4, 0, Math.PI * 2);
+        ctx.arc(x1, y, 3, 0, Math.PI * 2);
         ctx.fillStyle = gradient;
         ctx.fill();
 
         ctx.beginPath();
-        ctx.arc(x2, y, 4, 0, Math.PI * 2);
+        ctx.arc(x2, y, 3, 0, Math.PI * 2);
         ctx.fillStyle = gradient;
         ctx.fill();
 
-        if (i < pairs - 1) {
+        if (i < visiblePairs - 1) {
           const nextY = startY + (i + 1) * verticalSpacing;
           ctx.beginPath();
-          ctx.moveTo(x1, y + 4);
-          ctx.lineTo(x2 + 4, nextY);
-          ctx.strokeStyle = "rgba(212, 175, 55, 0.2)";
+          ctx.moveTo(x1, y + 3);
+          ctx.lineTo(x2 + 3, nextY);
+          ctx.strokeStyle = "rgba(212, 175, 55, 0.15)";
           ctx.lineWidth = 1.5;
           ctx.stroke();
 
           ctx.beginPath();
-          ctx.moveTo(x2, y + 4);
-          ctx.lineTo(x1 + 4, nextY);
-          ctx.strokeStyle = "rgba(212, 175, 55, 0.2)";
+          ctx.moveTo(x2, y + 3);
+          ctx.lineTo(x1 + 3, nextY);
+          ctx.strokeStyle = "rgba(212, 175, 55, 0.15)";
           ctx.stroke();
         }
       }
@@ -70,13 +77,9 @@ export function DNAAnimation() {
     }
 
     animate();
-
-    const handleResize = () => {
-      canvas.width = window.innerWidth;
-    };
-    window.addEventListener("resize", handleResize);
-    return () => window.removeEventListener("resize", handleResize);
+    window.addEventListener("resize", resize);
+    return () => window.removeEventListener("resize", resize);
   }, []);
 
-  return <canvas ref={canvasRef} className="w-full h-[400px]" />;
+  return <canvas ref={canvasRef} className="w-full h-full" />;
 }

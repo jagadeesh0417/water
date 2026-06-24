@@ -16,7 +16,7 @@ export default function AboutPage() {
         </div>
         <div className="relative z-10 max-w-4xl mx-auto px-4 text-center">
           <span className="text-[#D4AF37] text-sm tracking-widest uppercase">Our Story</span>
-          <h1 className="mt-4 text-4xl sm:text-5xl lg:text-6xl font-bold font-[Cinzel] text-white">
+          <h1 className="mt-4 text-4xl sm:text-5xl lg:text-6xl font-bold font-serif text-white">
             About <span className="text-[#D4AF37]">Quantum Health</span>
           </h1>
         </div>
@@ -25,18 +25,18 @@ export default function AboutPage() {
       <AnimatedSection className="py-16">
         <div className="max-w-4xl mx-auto px-4">
           <Card className="p-8 sm:p-12">
-            <h2 className="text-2xl sm:text-3xl font-[Cinzel] text-white mb-6">Our Mission</h2>
+            <h2 className="text-2xl sm:text-3xl font-serif text-white mb-6">Our Mission</h2>
             <p className="text-zinc-400 leading-relaxed mb-8">
               At Quantum Health, we believe that optimal wellness begins with what you put into your body. 
               Our mission is to revolutionize hydration by creating premium functional water that supports 
               your body&apos;s natural processes at the cellular level.
             </p>
-            <h2 className="text-2xl sm:text-3xl font-[Cinzel] text-white mb-6">Our Vision</h2>
+            <h2 className="text-2xl sm:text-3xl font-serif text-white mb-6">Our Vision</h2>
             <p className="text-zinc-400 leading-relaxed mb-8">
               We envision a world where everyone has access to advanced wellness hydration. A world where 
               water is more than just water — it&apos;s a vehicle for optimal health, vitality, and cellular wellness.
             </p>
-            <h2 className="text-2xl sm:text-3xl font-[Cinzel] text-white mb-6">Premium Quality Commitment</h2>
+            <h2 className="text-2xl sm:text-3xl font-serif text-white mb-6">Premium Quality Commitment</h2>
             <p className="text-zinc-400 leading-relaxed">
               Every batch of Quantum Cure is crafted with precision and care. We source the finest fulvic 
               minerals and naturally occurring trace elements to create a product that meets the highest 
@@ -55,7 +55,7 @@ export default function AboutPage() {
               { number: "100%", label: "Quality Guaranteed" },
             ].map((stat, i) => (
               <Card key={i} className="text-center py-8" hover>
-                <p className="text-3xl sm:text-4xl font-bold text-[#D4AF37] font-[Cinzel]">{stat.number}</p>
+                <p className="text-3xl sm:text-4xl font-bold text-[#D4AF37] font-serif">{stat.number}</p>
                 <p className="text-zinc-400 mt-2">{stat.label}</p>
               </Card>
             ))}

@@ -14,7 +14,9 @@ export function HeroSection() {
         <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-black to-transparent" />
       </div>
 
-      <DNAAnimation />
+      <div className="absolute inset-0 z-0 pointer-events-none">
+        <DNAAnimation />
+      </div>
 
       <div className="relative z-10 max-w-5xl mx-auto px-4 text-center">
         <motion.div
@@ -31,7 +33,7 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold font-[Cinzel] text-white leading-[1.1] tracking-tight"
+          className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold font-serif text-white leading-[1.1] tracking-tight"
         >
           Fuel Your Cells.
           <br />

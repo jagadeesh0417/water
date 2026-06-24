@@ -6,7 +6,7 @@ export default function AdminCustomers() {
   return (
     <div className="min-h-screen bg-black">
       <div className="max-w-7xl mx-auto px-4 py-8">
-        <h1 className="text-2xl font-bold font-[Cinzel] text-white mb-8">Customers</h1>
+        <h1 className="text-2xl font-bold font-serif text-white mb-8">Customers</h1>
         <Card>
           <div className="overflow-x-auto">
             <table className="w-full text-sm">

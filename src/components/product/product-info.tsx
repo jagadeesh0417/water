@@ -35,7 +35,7 @@ export function ProductInfo() {
     <div className="space-y-6">
       <div>
         <Badge variant="gold">New</Badge>
-        <h1 className="text-3xl sm:text-4xl font-bold font-[Cinzel] text-white mt-3">
+        <h1 className="text-3xl sm:text-4xl font-bold font-serif text-white mt-3">
           {product.name}
         </h1>
         <p className="text-lg text-zinc-400 mt-1">{product.tagline}</p>

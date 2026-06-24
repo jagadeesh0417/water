@@ -25,7 +25,7 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
           <div className="col-span-2 md:col-span-1">
-            <Link href="/" className="text-xl font-bold font-[Cinzel] text-[#D4AF37] tracking-wider">
+            <Link href="/" className="text-xl font-bold font-serif text-[#D4AF37] tracking-wider">
               QUANTUM<span className="text-white"> CURE</span>
               <span className="text-[8px] align-super text-[#D4AF37]">™</span>
             </Link>

@@ -44,7 +44,7 @@ export default function SciencePage() {
         </div>
         <div className="relative z-10 max-w-4xl mx-auto px-4 text-center">
           <span className="text-[#D4AF37] text-sm tracking-widest uppercase">The Science Behind</span>
-          <h1 className="mt-4 text-4xl sm:text-5xl lg:text-6xl font-bold font-[Cinzel] text-white">
+          <h1 className="mt-4 text-4xl sm:text-5xl lg:text-6xl font-bold font-serif text-white">
             Quantum <span className="text-[#D4AF37]">Wellness</span>
           </h1>
           <p className="mt-4 text-zinc-400 max-w-2xl mx-auto">
@@ -58,7 +58,7 @@ export default function SciencePage() {
           <AnimatedSection key={article.title} delay={i * 0.1}>
             <Card hover>
               <div className="flex items-start gap-4">
-                <span className="text-[#D4AF37] font-bold text-lg font-[Cinzel] flex-shrink-0">
+                <span className="text-[#D4AF37] font-bold text-lg font-serif flex-shrink-0">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <div>

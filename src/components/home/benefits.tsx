@@ -69,7 +69,7 @@ export function BenefitsSection() {
     <AnimatedSection className="py-24 bg-zinc-950">
       <div className="max-w-7xl mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-[Cinzel] text-white">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-serif text-white">
             Premium <span className="text-[#D4AF37]">Benefits</span>
           </h2>
           <p className="mt-4 text-zinc-400 max-w-2xl mx-auto">

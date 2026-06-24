@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function ProductPage() {
   return (
-    <div className="min-h-screen bg-black py-12 sm:py-20">
+    <div className="min-h-screen bg-black pt-20 sm:pt-28 pb-12 sm:pb-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-start">
           <ProductGallery />

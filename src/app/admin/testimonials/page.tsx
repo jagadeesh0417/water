@@ -8,7 +8,7 @@ export default function AdminTestimonials() {
     <div className="min-h-screen bg-black">
       <div className="max-w-7xl mx-auto px-4 py-8">
         <div className="flex items-center justify-between mb-8">
-          <h1 className="text-2xl font-bold font-[Cinzel] text-white">Testimonials</h1>
+          <h1 className="text-2xl font-bold font-serif text-white">Testimonials</h1>
           <Button variant="gold" size="sm">Add Testimonial</Button>
         </div>
         <Card>

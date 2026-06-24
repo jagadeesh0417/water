@@ -15,7 +15,7 @@ export default function CheckoutSuccessPage() {
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
           </svg>
         </div>
-        <h1 className="text-3xl sm:text-4xl font-bold font-[Cinzel] text-white mb-4">
+        <h1 className="text-3xl sm:text-4xl font-bold font-serif text-white mb-4">
           Order Confirmed!
         </h1>
         <p className="text-zinc-400 mb-8 max-w-md mx-auto">

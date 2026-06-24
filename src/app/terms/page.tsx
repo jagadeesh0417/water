@@ -8,7 +8,7 @@ export default function TermsPage() {
   return (
     <div className="min-h-screen bg-black py-24">
       <div className="max-w-3xl mx-auto px-4">
-        <h1 className="text-3xl sm:text-4xl font-bold font-[Cinzel] text-white mb-8">Terms & Conditions</h1>
+        <h1 className="text-3xl sm:text-4xl font-bold font-serif text-white mb-8">Terms & Conditions</h1>
         <div className="prose prose-invert prose-zinc max-w-none space-y-6 text-zinc-400">
           <p>Last updated: January 2025</p>
           <h2 className="text-white text-xl font-semibold">General</h2>

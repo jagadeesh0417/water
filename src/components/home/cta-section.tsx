@@ -12,7 +12,7 @@ export function CtaSection() {
       </div>
 
       <div className="relative z-10 max-w-4xl mx-auto px-4 text-center">
-        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-[Cinzel] text-white leading-tight">
+        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-serif text-white leading-tight">
           Ready to Experience{" "}
           <span className="text-[#D4AF37]">Quantum Wellness</span>?
         </h2>

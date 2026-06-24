@@ -42,7 +42,7 @@ export default function CartPage() {
     return (
       <div className="min-h-screen bg-black pt-24">
         <div className="max-w-2xl mx-auto px-4 text-center py-24">
-          <h1 className="text-3xl font-bold font-[Cinzel] text-white mb-4">Your Cart is Empty</h1>
+          <h1 className="text-3xl font-bold font-serif text-white mb-4">Your Cart is Empty</h1>
           <p className="text-zinc-400 mb-8">Looks like you haven&apos;t added anything yet.</p>
           <Link href="/product" className="inline-flex items-center justify-center font-semibold transition-all duration-300 px-8 py-4 text-base rounded-xl bg-gradient-to-r from-[#D4AF37] to-[#B8860B] text-black hover:opacity-90">
             Shop Quantum Cure
@@ -55,7 +55,7 @@ export default function CartPage() {
   return (
     <div className="min-h-screen bg-black pt-24">
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <h1 className="text-3xl font-bold font-[Cinzel] text-white mb-8">Shopping Cart</h1>
+        <h1 className="text-3xl font-bold font-serif text-white mb-8">Shopping Cart</h1>
 
         <div className="space-y-4 mb-8">
           {items.map(item => (

@@ -24,7 +24,7 @@ export default function AdminDashboard() {
     <div className="min-h-screen bg-black">
       <div className="max-w-7xl mx-auto px-4 py-8">
         <div className="flex items-center justify-between mb-8">
-          <h1 className="text-2xl font-bold font-[Cinzel] text-white">Dashboard</h1>
+          <h1 className="text-2xl font-bold font-serif text-white">Dashboard</h1>
           <Link href="/" className="text-sm text-zinc-500 hover:text-[#D4AF37]">
             View Site →
           </Link>

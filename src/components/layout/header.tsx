@@ -25,7 +25,7 @@ export function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 sm:h-20">
           <Link href="/" className="flex items-center gap-2">
-            <span className="text-xl sm:text-2xl font-bold font-[Cinzel] text-[#D4AF37] tracking-wider">
+            <span className="text-xl sm:text-2xl font-bold font-serif text-[#D4AF37] tracking-wider">
               QUANTUM<span className="text-white"> CURE</span>
             </span>
             <span className="hidden sm:inline text-[8px] align-super text-[#D4AF37]">™</span>

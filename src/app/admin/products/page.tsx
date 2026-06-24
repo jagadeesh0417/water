@@ -8,7 +8,7 @@ export default function AdminProducts() {
     <div className="min-h-screen bg-black">
       <div className="max-w-7xl mx-auto px-4 py-8">
         <div className="flex items-center justify-between mb-8">
-          <h1 className="text-2xl font-bold font-[Cinzel] text-white">Products</h1>
+          <h1 className="text-2xl font-bold font-serif text-white">Products</h1>
           <Button variant="gold" size="sm">Add Product</Button>
         </div>
         <Card>

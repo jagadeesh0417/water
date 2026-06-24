@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-serif: "Cinzel", ui-serif, Georgia, serif;
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-cinzel);
   --color-gold: #D4AF37;
   --color-gold-dark: #B8860B;
 }
@@ -15,7 +15,7 @@
 body {
   background: #000;
   color: #fff;
-  font-family: "Inter", sans-serif;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
 }
 
 ::selection {
@@ -24,14 +24,8 @@ body {
 }
 
 @keyframes slide-up {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 .animate-slide-up {

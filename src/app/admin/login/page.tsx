@@ -44,7 +44,7 @@ export default function AdminLogin() {
     <div className="min-h-screen bg-black flex items-center justify-center p-4">
       <Card className="w-full max-w-md p-8">
         <div className="text-center mb-8">
-          <h1 className="text-2xl font-bold font-[Cinzel] text-white">Admin Login</h1>
+          <h1 className="text-2xl font-bold font-serif text-white">Admin Login</h1>
           <p className="text-zinc-500 text-sm mt-2">Sign in to manage your store</p>
         </div>
         <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">

@@ -39,7 +39,7 @@ export function FaqSection() {
     <AnimatedSection className="py-24 bg-black">
       <div className="max-w-3xl mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-[Cinzel] text-white">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-serif text-white">
             Frequently Asked <span className="text-[#D4AF37]">Questions</span>
           </h2>
         </div>
